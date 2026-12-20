@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1226" height="76" viewBox="0 0 1226 76">
+  <rect width="100%" height="100%" rx="8" fill="#0f0f11"/>
+  <rect x="0" y="42" width="100%" height="34" fill="#1b1b1f"/>
+  <text x="20" y="63" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b6b74">LM Studio window</text>
+  <g transform="translate(20,0)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8e8e8">
+    <rect x="0" y="10" width="1186" height="21" rx="6" fill="#19191c" fill-opacity=".92" stroke="#ffffff" stroke-opacity=".12"/>
+    <text x="12.0" y="25.5" opacity="1">This chat: 12.4k tok (in 310k · out 9.1k)</text><text x="241.4" y="25.5" opacity="0.35">|</text><text x="252.4" y="25.5" opacity="1">Lifetime: 2.35M tok (in 61.07M · out 849k)</text><text x="487.2" y="25.5" opacity="0.35">|</text><text x="498.2" y="25.5" opacity="1">Today: in 14.67M · out 257k</text><text x="652.0" y="25.5" opacity="0.35">|</text><text x="663.0" y="25.5" opacity="1">Context</text><rect x="706.8" y="17" width="90" height="8" rx="4" fill="#ffffff" fill-opacity=".15"/><rect x="706.8" y="17" width="34.2" height="8" rx="4" fill="#4caf50"/><text x="802.8" y="25.5" opacity="1">38% of 32.8k</text><text x="875.6" y="25.5" opacity="0.35">|</text><polyline points="886.6,28.0 893.2,22.5 899.7,24.3 906.3,18.8 912.9,20.7 919.5,17.0 926.0,18.8 932.6,19.0" fill="none" stroke="#8ab4f8" stroke-width="1.4"/><text x="936.6" y="25.5" opacity="0.75">28.9 t/s</text><text x="987.8" y="25.5" opacity="0.35">|</text><circle cx="1002.3" cy="21.5" r="3.5" fill="#4caf50"/><text x="1009.8" y="25.5" opacity="1">Writing 412 tok · 28.9 t/s</text><text x="1158.2" y="25.5" opacity="0.35">|</text><text x="1169.2" y="25.5" opacity="0.7">⚙</text>
+  </g>
+</svg>

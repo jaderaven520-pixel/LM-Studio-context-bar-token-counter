@@ -1,0 +1,13 @@
+{
+  "name": "token-tracker",
+  "version": "1.0.0",
+  "description": "Counts chat, lifetime and context tokens; saves them to %USERPROFILE%\\TokenTracker",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
